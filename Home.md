@@ -5,6 +5,6 @@ Welcome to the COSC592-Pollinators-Recognition-Model-using-transfer-learning-app
 
 > %Clear Memory & Command Window
 
-`clc;`
-`clear all;`
-`close all;`
+`clc;
+ clear all;
+ close all;`
